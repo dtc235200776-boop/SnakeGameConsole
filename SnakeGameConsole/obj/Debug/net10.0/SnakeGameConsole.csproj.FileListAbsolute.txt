@@ -1,0 +1,14 @@
+D:\ProjectConsole\SnakeGameConsole\SnakeGameConsole\bin\Debug\net10.0\SnakeGameConsole.exe
+D:\ProjectConsole\SnakeGameConsole\SnakeGameConsole\bin\Debug\net10.0\SnakeGameConsole.deps.json
+D:\ProjectConsole\SnakeGameConsole\SnakeGameConsole\bin\Debug\net10.0\SnakeGameConsole.runtimeconfig.json
+D:\ProjectConsole\SnakeGameConsole\SnakeGameConsole\bin\Debug\net10.0\SnakeGameConsole.dll
+D:\ProjectConsole\SnakeGameConsole\SnakeGameConsole\bin\Debug\net10.0\SnakeGameConsole.pdb
+D:\ProjectConsole\SnakeGameConsole\SnakeGameConsole\obj\Debug\net10.0\SnakeGameConsole.GeneratedMSBuildEditorConfig.editorconfig
+D:\ProjectConsole\SnakeGameConsole\SnakeGameConsole\obj\Debug\net10.0\SnakeGameConsole.AssemblyInfoInputs.cache
+D:\ProjectConsole\SnakeGameConsole\SnakeGameConsole\obj\Debug\net10.0\SnakeGameConsole.AssemblyInfo.cs
+D:\ProjectConsole\SnakeGameConsole\SnakeGameConsole\obj\Debug\net10.0\SnakeGameConsole.csproj.CoreCompileInputs.cache
+D:\ProjectConsole\SnakeGameConsole\SnakeGameConsole\obj\Debug\net10.0\SnakeGameConsole.dll
+D:\ProjectConsole\SnakeGameConsole\SnakeGameConsole\obj\Debug\net10.0\refint\SnakeGameConsole.dll
+D:\ProjectConsole\SnakeGameConsole\SnakeGameConsole\obj\Debug\net10.0\SnakeGameConsole.pdb
+D:\ProjectConsole\SnakeGameConsole\SnakeGameConsole\obj\Debug\net10.0\SnakeGameConsole.genruntimeconfig.cache
+D:\ProjectConsole\SnakeGameConsole\SnakeGameConsole\obj\Debug\net10.0\ref\SnakeGameConsole.dll
